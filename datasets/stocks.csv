@@ -1,0 +1,9 @@
+ticker,company,closing_price,daily_change_pct
+AAPL,Apple,228.5,1.25
+MSFT,Microsoft,415.2,-0.45
+GOOGL,Alphabet,172.85,0.8
+AMZN,Amazon,198.4,2.1
+NVDA,NVIDIA,138.6,3.4
+META,Meta Platforms,582.1,-1.15
+TSLA,Tesla,254.75,-2.3
+NFLX,Netflix,760.3,1.65
