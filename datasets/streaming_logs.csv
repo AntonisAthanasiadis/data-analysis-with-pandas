@@ -1,0 +1,13 @@
+log_id,track,month,streams_k,skip_rate,region
+1001,  midnight echo ,Oct,190,0.18, eu 
+1002,SOLAR FLARE,Oct,160,,NA
+1003,Velvet Rain,Oct,corrupted,0.12,eu
+1004,Neon Drift ,Oct,310,0.09,na 
+1005,Paper Boats,Oct,140,0.25,EU
+1006,Static Pulse,Oct,240,0.21,na
+1007,Midnight Echo,Nov,230,0.16,EU
+1008,Neon Drift,Nov,400,0.08,NA
+1009,Velvet Rain,Nov,290,0.11,eu
+1010,Subway Lights,Nov,,0.14,NA
+1011,Silver Thread,Nov,115,,eu
+1012,Echo Chamber,Nov,275,0.19,na

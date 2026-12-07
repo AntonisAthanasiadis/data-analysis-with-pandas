@@ -1,0 +1,13 @@
+track_id,track,artist_id,genre,duration_sec,streams_k,explicit
+T01,Midnight Echo,A01,Electronic,215,420,False
+T02,Solar Flare,A02,Rock,248,310,True
+T03,Velvet Rain,A03,Indie,192,580,False
+T04,Neon Drift,A01,Electronic,264,710,False
+T05,Paper Boats,A03,Indie,180,290,False
+T06,Static Pulse,A02,Rock,230,495,True
+T07,Glass Horizon,A04,Ambient,310,185,False
+T08,Copper Wire,A05,Rock,205,360,True
+T09,Hazy Morning,A03,Indie,198,440,False
+T10,Subway Lights,A01,Electronic,242,630,False
+T11,Silver Thread,A04,Ambient,285,210,False
+T12,Echo Chamber,A05,Electronic,221,515,True
