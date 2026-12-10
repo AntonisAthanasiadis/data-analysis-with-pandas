@@ -1,0 +1,13 @@
+ticket_id,customer_name,email,product_sku,agent_notes,tags
+TKT-1001,  alice johnson ,Alice.Johnson@Example.com,ELEC-2026-LAP01,Priority: High | Issue: Screen flickering; requested replacement,hardware; warranty; urgent
+TKT-1002,BOB SMITH,bob.smith@WORKPLACE.ORG,HOME-2025-COF04,Priority: Low | Issue: Missing manual; sent PDF link,documentation; resolved
+TKT-1003,charlie.brown  ,charlie_b@shop.net,ELEC-2026-MON09,Priority: Medium | Issue: Delivery delayed; coupon issued,shipping; promo_code
+TKT-1004,Diana Prince,diana.prince@justice.gov,BOOK-2024-SCI12,Priority: High | Issue: Wrong edition shipped; return label created,fulfillment; return
+TKT-1005,  evan_wright,evan.wright@startup.io,TECH-2026-ROU02,Priority: Urgent | Issue: Firmware crash on boot; escalated to Tier 2,software; bug; tier2
+TKT-1006,FIONA GALLAGHER,fiona.g@MAIL.CO.UK,HOME-2025-BLN07,Priority: Low | Issue: Warranty registration question; resolved,warranty; resolved
+TKT-1007,,unknown_user_no_email,ELEC-2026-KEY05,Priority: Medium | Issue: Account login locked; password reset,auth; security
+TKT-1008,  george martin  ,g.martin@books.com,BOOK-2026-FIC03,Priority: Low | Issue: Damaged dust jacket; partial refund,shipping; refund
+TKT-1009,Hannah Abbott,hannah.abbott@hogwarts.edu,TECH-2025-CAM08,Priority: High | Issue: Lens scratch out of box; replacement approved,hardware; return; warranty
+TKT-1010,IAN MALCOLM,ian.malcolm@chaos-theory.org,BOOK-2024-MAT11,Priority: Medium | Issue: Billing duplicate charge; refund processed,billing; refund
+TKT-1011,julia_roberts ,julia.r@cinema.com,HOME-2026-LMP06,Priority: Low | Issue: Color mismatch; exchange requested,fulfillment; exchange
+TKT-1012,  KEVIN MCCALLISTER,kevin.m@homealone.net,ELEC-2026-SPK10,Priority: Urgent | Issue: Device overheating; safety review opened,hardware; safety; urgent
