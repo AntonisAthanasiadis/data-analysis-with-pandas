@@ -1,0 +1,9 @@
+order_id,customer_name,email,sku_code,delivery_tags
+ORD-9001,  Sofia Petrova ,sofia.petrova@example.bg,TECH-2026-PRO1,priority; gift_wrap
+ORD-9002,IVAN GEORGIEV,IVAN.GEORGIEV@WORK.COM,HOME-2025-LMP4,fragile; ground
+ORD-9003,elena dimitrova  ,elena_d@shop.net,TECH-2026-KEY2,leave_at_door; call_first
+ORD-9004,Nikolay Stoyanov,n.stoyanov@corp.org,BOOK-2024-PYT9,express
+ORD-9005,,missing_contact,HOME-2026-RUG3,
+ORD-9006,  maria ivanova,maria.iv@example.bg,BOOK-2025-SQL7,gift_wrap; express
+ORD-9007,Georgi Petrov  ,georgi.p@studio.io,TECH-2026-MON8,priority; fragile
+ORD-9008,ANNA KOVACHEVA,ANNA.K@MAIL.COM,HOME-2025-CHR5,ground; call_first

@@ -1,0 +1,9 @@
+shipment_id,origin,destination,weight_kg,freight_eur,status,notes
+SHP-01,Thessaloniki,Munich,1250.5,680.0,Delivered,Fragile; handle upright
+SHP-02,Rotterdam,Warsaw,840.0,510.5,In Transit,Standard pallet
+SHP-03,Hamburg,Vienna,2190.75,1120.0,Delivered,Express customs
+SHP-04,Valencia,Lyon,430.2,340.75,Delayed,Weather delay
+SHP-05,Gdansk,Prague,1680.0,890.0,Delivered,Cold chain
+SHP-06,Antwerp,Milan,995.4,560.25,In Transit,Standard
+SHP-07,Piraeus,Sofia,1510.8,740.0,Delivered,Priority
+SHP-08,Marseille,Zurich,720.0,495.0,Pending,Awaiting dispatch

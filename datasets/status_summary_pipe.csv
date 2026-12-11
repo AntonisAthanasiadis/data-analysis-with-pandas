@@ -1,0 +1,5 @@
+status|shipment_count|total_weight_kg|total_freight_eur
+Delayed|1|430.2|340.75
+Delivered|4|6632.05|3430.0
+In Transit|2|1835.4|1070.75
+Pending|1|720.0|495.0

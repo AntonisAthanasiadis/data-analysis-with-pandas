@@ -1,0 +1,19 @@
+region,subregion,quarter,revenue_k,units_sold
+EMEA,Balkans,Q1,240,60
+EMEA,Balkans,Q2,295,72
+EMEA,Western Europe,Q1,510,125
+EMEA,Western Europe,Q2,540,132
+EMEA,DACH,Q1,380,95
+EMEA,DACH,Q2,415,104
+NA,Northeast,Q1,620,150
+NA,Northeast,Q2,665,162
+NA,West Coast,Q1,590,140
+NA,West Coast,Q2,640,155
+NA,Midwest,Q1,310,80
+NA,Midwest,Q2,345,88
+APAC,East Asia,Q1,470,118
+APAC,East Asia,Q2,525,130
+APAC,ANZ,Q1,220,55
+APAC,ANZ,Q2,250,63
+APAC,Southeast Asia,Q1,290,75
+APAC,Southeast Asia,Q2,330,84

@@ -1,0 +1,145 @@
+region,subregion,year,quarter,category,revenue_k,units_sold,profit_k
+North America,US East,2025,Q1,Electronics,329.02,313,81.93
+North America,US East,2025,Q1,Home & Living,228.26,411,62.77
+North America,US East,2025,Q2,Electronics,352.85,335,71.98
+North America,US East,2025,Q2,Home & Living,237.84,428,55.42
+North America,US East,2025,Q3,Electronics,390.82,371,57.84
+North America,US East,2025,Q3,Home & Living,237.75,428,70.37
+North America,US East,2025,Q4,Electronics,458.58,436,89.88
+North America,US East,2025,Q4,Home & Living,293.21,528,54.83
+North America,US East,2026,Q1,Electronics,381.08,362,73.93
+North America,US East,2026,Q1,Home & Living,235.47,424,79.35
+North America,US East,2026,Q2,Electronics,427.61,406,100.49
+North America,US East,2026,Q2,Home & Living,266.89,480,67.26
+North America,US East,2026,Q3,Electronics,400.72,381,56.9
+North America,US East,2026,Q3,Home & Living,298.68,538,64.81
+North America,US East,2026,Q4,Electronics,524.93,499,118.11
+North America,US East,2026,Q4,Home & Living,319.06,574,99.87
+North America,US West,2025,Q1,Electronics,252.5,240,58.83
+North America,US West,2025,Q1,Home & Living,173.19,312,39.83
+North America,US West,2025,Q2,Electronics,319.87,304,53.1
+North America,US West,2025,Q2,Home & Living,199.8,360,66.93
+North America,US West,2025,Q3,Electronics,295.39,281,79.46
+North America,US West,2025,Q3,Home & Living,204.22,368,39.62
+North America,US West,2025,Q4,Electronics,332.61,316,59.2
+North America,US West,2025,Q4,Home & Living,203.63,367,63.74
+North America,US West,2026,Q1,Electronics,266.46,253,57.56
+North America,US West,2026,Q1,Home & Living,174.22,314,35.37
+North America,US West,2026,Q2,Electronics,320.32,304,77.52
+North America,US West,2026,Q2,Home & Living,217.04,391,65.76
+North America,US West,2026,Q3,Electronics,324.06,308,50.55
+North America,US West,2026,Q3,Home & Living,204.56,368,65.05
+North America,US West,2026,Q4,Electronics,366.86,349,54.66
+North America,US West,2026,Q4,Home & Living,271.15,488,62.36
+North America,Canada,2025,Q1,Electronics,486.67,462,86.63
+North America,Canada,2025,Q1,Home & Living,334.79,603,90.39
+North America,Canada,2025,Q2,Electronics,518.4,492,134.27
+North America,Canada,2025,Q2,Home & Living,334.53,602,98.69
+North America,Canada,2025,Q3,Electronics,527.48,501,77.01
+North America,Canada,2025,Q3,Home & Living,339.88,612,99.92
+North America,Canada,2025,Q4,Electronics,639.62,608,107.46
+North America,Canada,2025,Q4,Home & Living,405.2,729,130.88
+North America,Canada,2026,Q1,Electronics,568.61,540,134.76
+North America,Canada,2026,Q1,Home & Living,330.58,595,66.78
+North America,Canada,2026,Q2,Electronics,588.21,559,98.82
+North America,Canada,2026,Q2,Home & Living,410.35,739,135.83
+North America,Canada,2026,Q3,Electronics,628.22,597,165.22
+North America,Canada,2026,Q3,Home & Living,407.2,733,114.02
+North America,Canada,2026,Q4,Electronics,709.75,674,144.79
+North America,Canada,2026,Q4,Home & Living,465.31,838,100.04
+Europe,UK & Ireland,2025,Q1,Electronics,356.64,339,61.34
+Europe,UK & Ireland,2025,Q1,Home & Living,235.16,423,58.32
+Europe,UK & Ireland,2025,Q2,Electronics,403.54,383,56.9
+Europe,UK & Ireland,2025,Q2,Home & Living,264.87,477,69.4
+Europe,UK & Ireland,2025,Q3,Electronics,397.82,378,62.46
+Europe,UK & Ireland,2025,Q3,Home & Living,267.69,482,62.64
+Europe,UK & Ireland,2025,Q4,Electronics,496.46,472,105.75
+Europe,UK & Ireland,2025,Q4,Home & Living,332.25,598,97.02
+Europe,UK & Ireland,2026,Q1,Electronics,415.1,394,114.15
+Europe,UK & Ireland,2026,Q1,Home & Living,267.77,482,58.91
+Europe,UK & Ireland,2026,Q2,Electronics,418.21,397,75.28
+Europe,UK & Ireland,2026,Q2,Home & Living,291.87,525,54.29
+Europe,UK & Ireland,2026,Q3,Electronics,470.25,447,69.13
+Europe,UK & Ireland,2026,Q3,Home & Living,343.83,619,77.36
+Europe,UK & Ireland,2026,Q4,Electronics,555.85,528,88.94
+Europe,UK & Ireland,2026,Q4,Home & Living,369.85,666,95.42
+Europe,DACH,2025,Q1,Electronics,437.82,416,66.11
+Europe,DACH,2025,Q1,Home & Living,283.57,510,67.77
+Europe,DACH,2025,Q2,Electronics,451.62,429,93.03
+Europe,DACH,2025,Q2,Home & Living,278.86,502,93.98
+Europe,DACH,2025,Q3,Electronics,481.01,457,121.21
+Europe,DACH,2025,Q3,Home & Living,296.72,534,60.53
+Europe,DACH,2025,Q4,Electronics,579.88,551,150.77
+Europe,DACH,2025,Q4,Home & Living,361.4,651,83.84
+Europe,DACH,2026,Q1,Electronics,464.87,442,117.61
+Europe,DACH,2026,Q1,Home & Living,282.64,509,66.7
+Europe,DACH,2026,Q2,Electronics,500.0,475,128.5
+Europe,DACH,2026,Q2,Home & Living,285.68,514,82.28
+Europe,DACH,2026,Q3,Electronics,505.7,480,109.23
+Europe,DACH,2026,Q3,Home & Living,349.02,628,101.56
+Europe,DACH,2026,Q4,Electronics,607.6,577,168.91
+Europe,DACH,2026,Q4,Home & Living,395.57,712,104.03
+Europe,Nordics,2025,Q1,Electronics,231.48,220,38.43
+Europe,Nordics,2025,Q1,Home & Living,143.83,259,32.36
+Europe,Nordics,2025,Q2,Electronics,247.54,235,64.36
+Europe,Nordics,2025,Q2,Home & Living,160.93,290,39.43
+Europe,Nordics,2025,Q3,Electronics,259.87,247,49.9
+Europe,Nordics,2025,Q3,Home & Living,188.37,339,62.16
+Europe,Nordics,2025,Q4,Electronics,291.98,277,59.27
+Europe,Nordics,2025,Q4,Home & Living,163.29,294,55.36
+Europe,Nordics,2026,Q1,Electronics,222.5,211,42.5
+Europe,Nordics,2026,Q1,Home & Living,158.15,285,47.29
+Europe,Nordics,2026,Q2,Electronics,249.14,237,53.81
+Europe,Nordics,2026,Q2,Home & Living,188.89,340,49.3
+Europe,Nordics,2026,Q3,Electronics,256.93,244,57.3
+Europe,Nordics,2026,Q3,Home & Living,191.73,345,64.61
+Europe,Nordics,2026,Q4,Electronics,343.08,326,68.96
+Europe,Nordics,2026,Q4,Home & Living,214.94,387,50.73
+APAC,Japan & Korea,2025,Q1,Electronics,326.13,310,54.46
+APAC,Japan & Korea,2025,Q1,Home & Living,256.63,462,75.96
+APAC,Japan & Korea,2025,Q2,Electronics,342.74,326,93.23
+APAC,Japan & Korea,2025,Q2,Home & Living,241.84,435,80.53
+APAC,Japan & Korea,2025,Q3,Electronics,373.39,355,53.02
+APAC,Japan & Korea,2025,Q3,Home & Living,257.04,463,84.57
+APAC,Japan & Korea,2025,Q4,Electronics,455.6,433,125.29
+APAC,Japan & Korea,2025,Q4,Home & Living,292.16,526,92.32
+APAC,Japan & Korea,2026,Q1,Electronics,357.01,339,92.47
+APAC,Japan & Korea,2026,Q1,Home & Living,219.01,394,50.59
+APAC,Japan & Korea,2026,Q2,Electronics,405.07,385,109.77
+APAC,Japan & Korea,2026,Q2,Home & Living,244.07,439,71.02
+APAC,Japan & Korea,2026,Q3,Electronics,408.69,388,92.36
+APAC,Japan & Korea,2026,Q3,Home & Living,278.2,501,94.03
+APAC,Japan & Korea,2026,Q4,Electronics,503.19,478,132.34
+APAC,Japan & Korea,2026,Q4,Home & Living,311.3,560,93.08
+APAC,ANZ,2025,Q1,Electronics,487.63,463,123.37
+APAC,ANZ,2025,Q1,Home & Living,318.28,573,98.67
+APAC,ANZ,2025,Q2,Electronics,560.23,532,141.18
+APAC,ANZ,2025,Q2,Home & Living,419.04,754,119.01
+APAC,ANZ,2025,Q3,Electronics,594.44,565,157.53
+APAC,ANZ,2025,Q3,Home & Living,389.08,700,91.04
+APAC,ANZ,2025,Q4,Electronics,679.03,645,150.07
+APAC,ANZ,2025,Q4,Home & Living,448.01,806,83.33
+APAC,ANZ,2026,Q1,Electronics,604.02,574,108.72
+APAC,ANZ,2026,Q1,Home & Living,344.22,620,94.66
+APAC,ANZ,2026,Q2,Electronics,611.72,581,96.65
+APAC,ANZ,2026,Q2,Home & Living,420.93,758,111.13
+APAC,ANZ,2026,Q3,Electronics,639.01,607,145.06
+APAC,ANZ,2026,Q3,Home & Living,435.02,783,84.39
+APAC,ANZ,2026,Q4,Electronics,774.18,735,167.22
+APAC,ANZ,2026,Q4,Home & Living,495.98,893,139.87
+APAC,Southeast Asia,2025,Q1,Electronics,386.54,367,71.51
+APAC,Southeast Asia,2025,Q1,Home & Living,259.22,467,79.58
+APAC,Southeast Asia,2025,Q2,Electronics,413.23,393,62.4
+APAC,Southeast Asia,2025,Q2,Home & Living,249.51,449,45.91
+APAC,Southeast Asia,2025,Q3,Electronics,429.32,408,70.41
+APAC,Southeast Asia,2025,Q3,Home & Living,313.2,564,64.21
+APAC,Southeast Asia,2025,Q4,Electronics,529.64,503,127.11
+APAC,Southeast Asia,2025,Q4,Home & Living,319.0,574,91.23
+APAC,Southeast Asia,2026,Q1,Electronics,438.32,416,99.06
+APAC,Southeast Asia,2026,Q1,Home & Living,307.67,554,75.99
+APAC,Southeast Asia,2026,Q2,Electronics,459.33,436,113.0
+APAC,Southeast Asia,2026,Q2,Home & Living,288.3,519,52.47
+APAC,Southeast Asia,2026,Q3,Electronics,490.24,466,75.5
+APAC,Southeast Asia,2026,Q3,Home & Living,350.95,632,90.9
+APAC,Southeast Asia,2026,Q4,Electronics,568.44,540,114.26
+APAC,Southeast Asia,2026,Q4,Home & Living,382.79,689,93.4
