@@ -1,0 +1,5 @@
+order_id,customer_id,product_code,amount_usd,order_month
+ORD-507,CUST-02,P-300,640.0,2026-04
+ORD-508,CUST-04,P-100,210.0,2026-04
+ORD-509,CUST-03,P-400,980.0,2026-05
+ORD-510,CUST-06,P-200,155.0,2026-06
